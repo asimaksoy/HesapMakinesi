@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Hesap Makinesi", "Hesap Makinesi\Hesap Makinesi.csproj", "{166F37F8-1B0F-4AFB-8FBC-D5F526B5BDEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{166F37F8-1B0F-4AFB-8FBC-D5F526B5BDEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{166F37F8-1B0F-4AFB-8FBC-D5F526B5BDEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{166F37F8-1B0F-4AFB-8FBC-D5F526B5BDEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{166F37F8-1B0F-4AFB-8FBC-D5F526B5BDEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {137EF6C2-6E40-429F-9118-7BEF2A62F5A1}
+	EndGlobalSection
+EndGlobal
